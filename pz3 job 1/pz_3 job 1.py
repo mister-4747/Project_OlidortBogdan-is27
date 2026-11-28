@@ -11,3 +11,4 @@ c = n % 10
 
 print((a <= b <= c) or (a >= b >= c))
 
+
