@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="af3f2ce1-0945-4c69-98ec-7dfa683bcacf" name="Changes" comment="pz_3" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;mister-4747&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/mister-4747/Project_OlidortBogdan-is27.git&quot;,
+    &quot;accountId&quot;: &quot;1d22132b-9815-40d8-a84d-c0a420249ef1&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3KSWt1ZinicXgyhPJWXHdsRZZJA" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.1.executor": "Run",
+    "Python.PZ_2_1.executor": "Run",
+    "Python.hello.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.pz 3 job 1.executor": "Run",
+    "Python.pz22.executor": "Run",
+    "Python.pz3 real.executor": "Run",
+    "Python.pz3_job2.executor": "Run",
+    "Python.pz4_job2.executor": "Run",
+    "Python.pz5_job1.executor": "Run",
+    "Python.pz5_job2.executor": "Run",
+    "Python.pz6_job1.executor": "Run",
+    "Python.pz6_job2.executor": "Run",
+    "Python.pz6_job3.executor": "Run",
+    "Python.pz7_job1.executor": "Run",
+    "Python.pz7_job2.executor": "Run",
+    "Python.pz_3 job 1.executor": "Run",
+    "Python.pz_4job1.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "configurable.group.python.group.settings"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="Project_OlidortBogdan-is27" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="af3f2ce1-0945-4c69-98ec-7dfa683bcacf" name="Changes" comment="" />
+      <created>1791551662950</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1791551662950</updated>
+    </task>
+    <task id="LOCAL-00001" summary="До работы">
+      <option name="closed" value="true" />
+      <created>1791551979285</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1791551979285</updated>
+    </task>
+    <task id="LOCAL-00002" summary="До работы">
+      <option name="closed" value="true" />
+      <created>1794514219882</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1794514219882</updated>
+    </task>
+    <task id="LOCAL-00003" summary="До работы">
+      <option name="closed" value="true" />
+      <created>1795821057603</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1795821057604</updated>
+    </task>
+    <task id="LOCAL-00004" summary="До работы">
+      <option name="closed" value="true" />
+      <created>1795862681577</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1795862681577</updated>
+    </task>
+    <task id="LOCAL-00005" summary="pz_3">
+      <option name="closed" value="true" />
+      <created>1795862711068</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1795862711068</updated>
+    </task>
+    <task id="LOCAL-00006" summary="pz_2">
+      <option name="closed" value="true" />
+      <created>1795862854962</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1795862854962</updated>
+    </task>
+    <task id="LOCAL-00007" summary="j">
+      <option name="closed" value="true" />
+      <created>1795863032171</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1795863032171</updated>
+    </task>
+    <task id="LOCAL-00008" summary="1">
+      <option name="closed" value="true" />
+      <created>1795863053288</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1795863053288</updated>
+    </task>
+    <task id="LOCAL-00009" summary="pz_2">
+      <option name="closed" value="true" />
+      <created>1795863111814</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1795863111814</updated>
+    </task>
+    <task id="LOCAL-00010" summary="pz_3">
+      <option name="closed" value="true" />
+      <created>1795863301050</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1795863301050</updated>
+    </task>
+    <task id="LOCAL-00011" summary="pz_3">
+      <option name="closed" value="true" />
+      <created>1795868292715</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1795868292715</updated>
+    </task>
+    <task id="LOCAL-00012" summary="pz_3">
+      <option name="closed" value="true" />
+      <created>1795869308252</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1795869308252</updated>
+    </task>
+    <task id="LOCAL-00013" summary="pz_3">
+      <option name="closed" value="true" />
+      <created>1796214657657</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1796214657657</updated>
+    </task>
+    <task id="LOCAL-00014" summary="pz_3">
+      <option name="closed" value="true" />
+      <created>1796216484181</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1796216484181</updated>
+    </task>
+    <option name="localTasksCounter" value="15" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="pz2_1" />
+    <MESSAGE value="До работы" />
+    <MESSAGE value="j" />
+    <MESSAGE value="1" />
+    <MESSAGE value="pz3" />
+    <MESSAGE value="pz_2" />
+    <MESSAGE value="pz_3" />
+    <option name="LAST_COMMIT_MESSAGE" value="pz_3" />
+  </component>
+</project>
